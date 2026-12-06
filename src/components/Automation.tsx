@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 
 const serviceLinks: { label: string; to: string }[] = [
+  { label: 'Fleet maintenance software', to: '/fleet-maintenance-software' },
   { label: 'AI agents', to: '/ai-agents' },
   { label: 'AI phone systems', to: '/ai-phone-systems' },
   { label: 'Business automation', to: '/business-automation' },
