@@ -66,28 +66,50 @@ export function WhatIBuild() {
       <div className="max-w-[1400px] mx-auto px-6 md:px-10">
         {/* What I build */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-          <div className="lg:col-span-6 reveal-left">
-            <div className="relative aspect-[4/3] overflow-hidden">
-              <img
-                src="/images/image4.jpeg"
-                alt="AI work at night"
-                className="w-full h-full object-cover scale-x-[-1]"
-              />
-              <div className="absolute inset-0 bg-gradient-to-r from-keo-black/50 to-transparent" />
-            </div>
-          </div>
+          <figure className="lg:col-span-6 rounded-lg border border-keo-muted bg-keo-black p-4 sm:p-6">
+            <figcaption className="mb-5">
+              <p className="text-xs text-keo-light">Example dashboard</p>
+              <p className="mt-1 text-lg font-medium text-keo-white">Fleet maintenance</p>
+            </figcaption>
+            <table className="w-full border-collapse text-left text-xs sm:text-sm">
+              <caption className="sr-only">Example service queue</caption>
+              <thead className="border-y border-keo-muted bg-keo-card text-keo-light">
+                <tr>
+                  <th scope="col" className="py-3 pl-2 pr-2 font-medium sm:pl-3">Vehicle</th>
+                  <th scope="col" className="py-3 pr-2 font-medium">Service</th>
+                  <th scope="col" className="py-3 pr-2 font-medium sm:pr-3">Status</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-keo-muted text-keo-light">
+                <tr>
+                  <th scope="row" className="py-4 pl-2 pr-2 font-medium text-keo-white sm:pl-3">Truck 12</th>
+                  <td className="pr-2">Oil change</td>
+                  <td className="pr-2 text-keo-amber sm:pr-3">Due soon</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-4 pl-2 pr-2 font-medium text-keo-white sm:pl-3">Van 04</th>
+                  <td className="pr-2">Brake inspection</td>
+                  <td className="pr-2 sm:pr-3">Scheduled</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="py-4 pl-2 pr-2 font-medium text-keo-white sm:pl-3">Truck 08</th>
+                  <td className="pr-2">Tire rotation</td>
+                  <td className="pr-2 sm:pr-3">Complete</td>
+                </tr>
+              </tbody>
+            </table>
+          </figure>
 
           <div className="lg:col-span-6">
             <p className="reveal text-[11px] tracking-widest3 uppercase text-keo-dim mb-4">
               What I Build
             </p>
             <h3 className="reveal reveal-delay-1 font-display text-4xl md:text-5xl lg:text-6xl text-keo-white mb-6">
-              AI systems for modern businesses
+              Custom fleet maintenance software
             </h3>
             <p className="reveal reveal-delay-2 text-base md:text-lg text-keo-mid leading-relaxed font-light mb-8 max-w-md">
-              AI agents and automation that answer every call, book every
-              appointment, capture every lead, and give the owner their time
-              back.
+              Keep preventive maintenance schedules, work orders, and service
+              history together in software built around how your fleet operates.
             </p>
             <ul className="reveal reveal-delay-3 space-y-3 max-w-md">
               {serviceLinks.map((item) => (
