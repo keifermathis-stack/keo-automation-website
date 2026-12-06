@@ -1,5 +1,5 @@
 import { ArrowDown, Check, Truck } from 'lucide-react';
-import Contact from '@/components/Contact';
+import DemoRequestForm from '@/components/DemoRequestForm';
 import Page from '@/components/Page';
 
 const features = [
@@ -236,7 +236,7 @@ export default function FleetMaintenancePage() {
         </div>
       </section>
 
-      <Contact />
+      <DemoRequestForm />
     </Page>
   );
 }
