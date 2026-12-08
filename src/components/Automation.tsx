@@ -3,12 +3,6 @@ import { ArrowUpRight } from 'lucide-react';
 
 const serviceLinks: { label: string; to: string }[] = [
   { label: 'Fleet maintenance software', to: '/fleet-maintenance-software' },
-  { label: 'AI agents', to: '/ai-agents' },
-  { label: 'AI phone systems', to: '/ai-phone-systems' },
-  { label: 'Business automation', to: '/business-automation' },
-  { label: 'Websites & workflows', to: '/websites-workflows' },
-  { label: 'Lead capture', to: '/lead-capture' },
-  { label: 'AI-powered tools', to: '/ai-powered-tools' },
 ];
 
 const proofItems = [
@@ -27,22 +21,6 @@ const offerings = [
     title: 'Missed-call text-back',
     description: 'Every missed call gets a text back in under a minute, so the customer books with you instead of calling the next shop.',
     to: '/missed-call-text-back',
-  },
-  {
-    title: 'AI phone callers',
-    description: 'An AI caller that answers the phone, qualifies the caller, and books the job — even when your team is out on a job.',
-  },
-  {
-    title: 'Lead capture',
-    description: 'Every lead from every channel, captured in one place and followed up automatically. No more leads lost to a missed call or an unanswered form.',
-  },
-  {
-    title: 'Lead generation',
-    description: 'Outbound systems that put your business in front of the customers you actually want, and keep the pipeline full.',
-  },
-  {
-    title: 'Custom software and apps',
-    description: "Software built around your operation, not the other way around. If the off-the-shelf tools don't fit how you work, we build one that does.",
   },
 ];
 
@@ -73,16 +51,12 @@ export default function Automation() {
             Every business we work with runs on the phone and the road. We build the systems that handle the work between the call and the job.
           </p>
         </div>
-        <ul className="grid gap-px overflow-hidden rounded-lg border border-keo-border bg-keo-border sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-px overflow-hidden rounded-lg border border-keo-border bg-keo-border sm:grid-cols-2">
           {offerings.map(({ title, description, to }) => (
             <li key={title} className="flex flex-col items-start bg-keo-surface p-6 md:p-8">
               <h3 className="text-base font-medium text-keo-ink">{title}</h3>
               <p className="mt-2 flex-1 text-sm leading-relaxed text-keo-body">{description}</p>
-              {to ? (
-                <Link to={to} className={linkStyle}>Learn more</Link>
-              ) : (
-                <a href="#contact" className={linkStyle}>Book a free call</a>
-              )}
+              <Link to={to} className={linkStyle}>Learn more</Link>
             </li>
           ))}
         </ul>
