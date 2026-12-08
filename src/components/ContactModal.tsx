@@ -87,46 +87,46 @@ export default function ContactModal() {
       onClick={close}
     >
       {/* Backdrop */}
-      <div className="absolute inset-0 bg-keo-black/80 backdrop-blur-sm modal-fade-in" />
+      <div className="absolute inset-0 bg-slate-200/80" />
 
       {/* Panel */}
       <div
-        className="relative z-10 w-full max-w-lg bg-keo-deep grain border border-keo-border modal-scale-in max-h-[90vh] overflow-y-auto"
+        className="relative z-10 w-full max-w-lg bg-keo-surface border border-keo-border max-h-[90vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="p-8 md:p-10">
           <div className="flex items-start justify-between mb-8">
             <div>
-              <p className="text-[11px] tracking-widest3 uppercase text-keo-amber mb-3">
+              <p className="text-[11px] tracking-widest3 uppercase text-keo-accent mb-3">
                 Contact
               </p>
-              <h2 className="font-display text-3xl md:text-4xl text-keo-white leading-[1.1]">
+              <h2 className="font-display text-3xl md:text-4xl text-keo-ink leading-[1.1]">
                 Let's get your
                 <br />
-                time back<span className="text-keo-amber">.</span>
+                time back<span className="text-keo-accent">.</span>
               </h2>
             </div>
             <button
               onClick={close}
               aria-label="Close"
-              className="text-keo-dim hover:text-keo-amber transition-colors -mt-1 -mr-1 p-1"
+              className="bg-keo-accent text-white hover:bg-keo-accent-hover transition-colors -mt-1 -mr-1 p-1"
             >
               <X size={22} />
             </button>
           </div>
 
           {status === 'success' ? (
-            <div className="border border-keo-amber/40 bg-keo-card/50 p-8 text-center">
-              <CheckCircle2 size={32} className="text-keo-amber mx-auto mb-4" />
-              <p className="font-display text-2xl text-keo-white mb-2">
+            <div className="border border-keo-border bg-keo-surface p-8 text-center">
+              <CheckCircle2 size={32} className="text-keo-accent mx-auto mb-4" />
+              <p className="font-display text-2xl text-keo-ink mb-2">
                 Message sent.
               </p>
-              <p className="text-sm text-keo-mid font-light">
+              <p className="text-sm text-keo-body font-light">
                 I'll get back to you shortly.
               </p>
               <button
                 onClick={() => setStatus('idle')}
-                className="mt-6 text-[10px] tracking-widest2 uppercase text-keo-dim hover:text-keo-amber transition-colors"
+                className="mt-6 bg-keo-accent px-3 py-2 text-[10px] tracking-widest2 uppercase text-white hover:bg-keo-accent-hover transition-colors"
               >
                 Send another
               </button>
@@ -137,7 +137,7 @@ export default function ContactModal() {
                 <div>
                   <label
                     htmlFor="modal-contact-name"
-                    className="block text-[10px] tracking-widest2 uppercase text-keo-amber mb-2"
+                    className="block text-[10px] tracking-widest2 uppercase text-keo-accent mb-2"
                   >
                     Name
                   </label>
@@ -150,7 +150,7 @@ export default function ContactModal() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     disabled={status === 'submitting'}
-                    className="w-full bg-transparent border-b border-keo-border focus:border-keo-amber transition-colors py-3 text-keo-white placeholder-keo-dim/50 outline-none disabled:opacity-50"
+                    className="w-full bg-transparent border-b border-keo-control focus:border-keo-accent transition-colors py-3 text-keo-ink placeholder-keo-secondary disabled:opacity-50"
                     placeholder="Your name"
                   />
                 </div>
@@ -158,7 +158,7 @@ export default function ContactModal() {
                 <div>
                   <label
                     htmlFor="modal-contact-email"
-                    className="block text-[10px] tracking-widest2 uppercase text-keo-amber mb-2"
+                    className="block text-[10px] tracking-widest2 uppercase text-keo-accent mb-2"
                   >
                     Email
                   </label>
@@ -170,7 +170,7 @@ export default function ContactModal() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     disabled={status === 'submitting'}
-                    className="w-full bg-transparent border-b border-keo-border focus:border-keo-amber transition-colors py-3 text-keo-white placeholder-keo-dim/50 outline-none disabled:opacity-50"
+                    className="w-full bg-transparent border-b border-keo-control focus:border-keo-accent transition-colors py-3 text-keo-ink placeholder-keo-secondary disabled:opacity-50"
                     placeholder="you@business.com"
                   />
                 </div>
@@ -178,7 +178,7 @@ export default function ContactModal() {
                 <div>
                   <label
                     htmlFor="modal-contact-message"
-                    className="block text-[10px] tracking-widest2 uppercase text-keo-amber mb-2"
+                    className="block text-[10px] tracking-widest2 uppercase text-keo-accent mb-2"
                   >
                     Message
                   </label>
@@ -190,13 +190,13 @@ export default function ContactModal() {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     disabled={status === 'submitting'}
-                    className="w-full bg-transparent border-b border-keo-border focus:border-keo-amber transition-colors py-3 text-keo-white placeholder-keo-dim/50 outline-none resize-none disabled:opacity-50"
+                    className="w-full bg-transparent border-b border-keo-control focus:border-keo-accent transition-colors py-3 text-keo-ink placeholder-keo-secondary resize-none disabled:opacity-50"
                     placeholder="What problem are you trying to solve?"
                   />
                 </div>
 
                 {status === 'error' && (
-                  <div className="flex items-center gap-2 text-sm text-red-400">
+                  <div className="flex items-center gap-2 text-sm text-keo-ink">
                     <AlertCircle size={16} />
                     <span>{errorMsg}</span>
                   </div>
@@ -205,17 +205,17 @@ export default function ContactModal() {
                 <button
                   type="submit"
                   disabled={status === 'submitting'}
-                  className="group flex items-center gap-3 bg-keo-amber text-keo-black px-7 py-4 text-[11px] tracking-widest2 uppercase font-medium hover:bg-keo-white transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="flex items-center gap-3 bg-keo-accent text-white px-7 py-4 text-[11px] tracking-widest2 uppercase font-medium hover:bg-keo-accent-hover transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {status === 'submitting' ? (
                     <>
-                      <Loader2 size={16} className="animate-spin" />
+                      <Loader2 size={16} className="motion-safe:animate-spin" />
                       Sending
                     </>
                   ) : (
                     <>
                       Send Message
-                      <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                      <ArrowUpRight size={16} />
                     </>
                   )}
                 </button>
@@ -223,15 +223,15 @@ export default function ContactModal() {
 
               <a
                 href={`mailto:${contactEmail}`}
-                className="group inline-flex items-center gap-2 mt-6 text-sm text-keo-light hover:text-keo-amber transition-colors"
+                className="group inline-flex items-center gap-2 mt-6 text-sm text-keo-accent hover:text-keo-accent-hover transition-colors"
               >
-                <span className="text-[10px] tracking-widest2 uppercase text-keo-dim">
+                <span className="text-[10px] tracking-widest2 uppercase text-keo-secondary">
                   Or email directly
                 </span>
-                <span className="border-b border-keo-border group-hover:border-keo-amber transition-colors">
+                <span className="border-b border-keo-border group-hover:border-keo-accent transition-colors">
                   {contactEmail}
                 </span>
-                <ArrowUpRight size={14} className="text-keo-dim group-hover:text-keo-amber transition-colors" />
+                <ArrowUpRight size={14} className="text-keo-secondary group-hover:text-keo-accent transition-colors" />
               </a>
             </>
           )}
