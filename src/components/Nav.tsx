@@ -62,16 +62,16 @@ export default function Nav() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        className={`fixed top-0 left-0 right-0 z-50 bg-keo-surface border-b transition-colors ${
           scrolled
-            ? 'bg-keo-black/80 backdrop-blur-md border-b border-keo-border'
-            : 'bg-transparent border-b border-transparent'
+            ? 'border-keo-border'
+            : 'border-transparent'
         }`}
       >
         <nav className="max-w-[1400px] mx-auto px-6 md:px-10 h-16 md:h-20 flex items-center justify-between">
           <Link
             to="/"
-            className="font-display text-xl md:text-2xl tracking-widest2 text-keo-white"
+            className="font-display text-xl md:text-2xl tracking-widest2 text-keo-ink"
           >
             {'KEOAUTOMATION'}
           </Link>
@@ -82,7 +82,7 @@ export default function Nav() {
                 key={item.label}
                 href={item.hash ? `/#${item.hash}` : item.to}
                 onClick={(e) => handleNavClick(e, item)}
-                className="nav-link text-[10px] tracking-widest2 uppercase text-keo-light hover:text-keo-white transition-colors"
+                className="text-[10px] tracking-widest2 uppercase text-keo-accent hover:underline transition-colors"
               >
                 {item.label}
               </a>
@@ -91,14 +91,14 @@ export default function Nav() {
 
           <button
             onClick={() => openModal()}
-            className="hidden md:inline-flex items-center gap-2 px-5 py-2 rounded-full border border-keo-border text-[10px] tracking-widest2 uppercase text-keo-light hover:text-keo-black hover:bg-keo-amber hover:border-keo-amber transition-all duration-300"
+            className="hidden md:inline-flex items-center gap-2 px-5 py-2 rounded-full border border-keo-accent bg-keo-accent text-[10px] tracking-widest2 uppercase text-white hover:bg-keo-accent-hover transition-colors"
           >
             Get in Touch
           </button>
 
           <button
             onClick={() => setOpen((v) => !v)}
-            className="md:hidden text-keo-white p-2 -mr-2"
+            className="md:hidden bg-keo-accent text-white p-2 -mr-2 hover:bg-keo-accent-hover transition-colors"
             aria-label="Toggle menu"
           >
             {open ? <X size={22} /> : <Menu size={22} />}
@@ -108,24 +108,17 @@ export default function Nav() {
 
       {/* Mobile menu */}
       <div
-        className={`fixed inset-0 z-40 bg-keo-black md:hidden transition-opacity duration-400 ${
-          open ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
+        className={`fixed inset-0 z-40 bg-keo-surface md:hidden ${
+          open ? 'visible' : 'invisible'
         }`}
       >
         <div className="flex flex-col items-center justify-center h-full gap-5">
-          {NAV_ITEMS.map((item, i) => (
+          {NAV_ITEMS.map((item) => (
             <a
               key={item.label}
               href={item.hash ? `/#${item.hash}` : item.to}
               onClick={(e) => handleNavClick(e, item)}
-              className="font-display text-2xl text-keo-white hover:text-keo-amber transition-colors"
-              style={{
-                transitionDelay: open ? `${i * 60}ms` : '0ms',
-                opacity: open ? 1 : 0,
-                transform: open ? 'translateY(0)' : 'translateY(12px)',
-                transitionProperty: 'opacity, transform, color',
-                transitionDuration: '0.4s',
-              }}
+              className="font-display text-2xl text-keo-accent hover:underline"
             >
               {item.label}
             </a>

@@ -20,8 +20,8 @@ const inputs = [
   { name: 'fleet_size', label: 'Approximate fleet size', type: 'number', min: 1, max: countLimit, step: 1 },
 ];
 
-const labelClass = 'block text-[10px] tracking-widest2 uppercase text-keo-amber mb-2';
-const inputClass = 'w-full bg-transparent border-b border-keo-border focus:border-keo-amber transition-colors py-3 text-keo-white placeholder-keo-dim/50 outline-none disabled:opacity-50';
+const labelClass = 'block text-[10px] tracking-widest2 uppercase text-keo-accent mb-2';
+const inputClass = 'w-full bg-transparent border-b border-keo-control focus:border-keo-accent transition-colors py-3 text-keo-ink placeholder-keo-secondary disabled:opacity-50';
 
 function isValidCount(value: number) {
   return Number.isInteger(value) && value >= 1 && value <= countLimit;
@@ -85,42 +85,42 @@ export default function DemoRequestForm() {
   };
 
   return (
-    <section id="contact" className="relative bg-keo-deep grain py-20 md:py-28">
+    <section id="contact" className="relative bg-keo-subtle py-20 md:py-28">
       <div className="max-w-[1400px] mx-auto px-6 md:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
           <div className="lg:col-span-6">
-            <h2 className="font-display text-4xl leading-[1.05] text-keo-white md:text-5xl lg:text-6xl">
+            <h2 className="font-display text-4xl leading-[1.05] text-keo-ink md:text-5xl lg:text-6xl">
               Request a demo
             </h2>
-            <p className="mt-5 max-w-md text-lg text-keo-mid leading-relaxed font-light">
+            <p className="mt-5 max-w-md text-lg text-keo-body leading-relaxed font-light">
               Tell us about your fleet and how you manage maintenance today. We’ll follow up to schedule a walkthrough.
             </p>
             <a
               href={`mailto:${contactEmail}`}
-              className="group inline-flex items-center gap-2 mt-8 text-sm text-keo-light hover:text-keo-amber transition-colors"
+              className="group inline-flex items-center gap-2 mt-8 text-sm text-keo-accent hover:text-keo-accent-hover transition-colors"
             >
-              <span className="text-[10px] tracking-widest2 uppercase text-keo-dim">
+              <span className="text-[10px] tracking-widest2 uppercase text-keo-secondary">
                 Or email directly
               </span>
-              <span className="border-b border-keo-border group-hover:border-keo-amber transition-colors">
+              <span className="border-b border-keo-border group-hover:border-keo-accent transition-colors">
                 {contactEmail}
               </span>
-              <ArrowUpRight size={14} aria-hidden="true" className="text-keo-dim group-hover:text-keo-amber transition-colors" />
+              <ArrowUpRight size={14} aria-hidden="true" className="text-keo-secondary group-hover:text-keo-accent transition-colors" />
             </a>
           </div>
 
           <div className="lg:col-span-6">
             {status === 'success' ? (
-              <div className="border border-keo-amber/40 bg-keo-card/50 p-8 md:p-10 text-center">
+              <div className="border border-keo-border bg-keo-surface p-8 md:p-10 text-center">
                 <div role="status">
-                  <CheckCircle2 size={32} aria-hidden="true" className="text-keo-amber mx-auto mb-4" />
-                  <p className="font-display text-2xl text-keo-white mb-2">Demo request sent.</p>
-                  <p className="text-sm text-keo-mid font-light">We’ll get back to you shortly.</p>
+                  <CheckCircle2 size={32} aria-hidden="true" className="text-keo-accent mx-auto mb-4" />
+                  <p className="font-display text-2xl text-keo-ink mb-2">Demo request sent.</p>
+                  <p className="text-sm text-keo-body font-light">We’ll get back to you shortly.</p>
                 </div>
                 <button
                   type="button"
                   onClick={() => setStatus('idle')}
-                  className="mt-6 text-[10px] tracking-widest2 uppercase text-keo-dim hover:text-keo-amber transition-colors"
+                  className="mt-6 bg-keo-accent px-3 py-2 text-[10px] tracking-widest2 uppercase text-white hover:bg-keo-accent-hover transition-colors"
                 >
                   Send another request
                 </button>
@@ -166,7 +166,7 @@ export default function DemoRequestForm() {
                   </div>
 
                   {status === 'error' && (
-                    <div role="alert" className="flex items-center gap-2 text-sm text-red-400">
+                    <div role="alert" className="flex items-center gap-2 text-sm text-keo-ink">
                       <AlertCircle size={16} aria-hidden="true" className="shrink-0" />
                       <span>{errorMsg}</span>
                     </div>
@@ -174,7 +174,7 @@ export default function DemoRequestForm() {
 
                   <button
                     type="submit"
-                    className="group flex items-center gap-3 bg-keo-amber text-keo-black px-7 py-4 text-[11px] tracking-widest2 uppercase font-medium hover:bg-keo-white transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="flex items-center gap-3 bg-keo-accent text-white px-7 py-4 text-[11px] tracking-widest2 uppercase font-medium hover:bg-keo-accent-hover transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {status === 'submitting' ? (
                       <>
@@ -184,7 +184,7 @@ export default function DemoRequestForm() {
                     ) : (
                       <>
                         Request a Demo
-                        <ArrowUpRight size={16} aria-hidden="true" className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                        <ArrowUpRight size={16} aria-hidden="true" />
                       </>
                     )}
                   </button>

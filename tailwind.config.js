@@ -1,3 +1,5 @@
+import colors from 'tailwindcss/colors.js';
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
@@ -5,18 +7,15 @@ export default {
     extend: {
       colors: {
         keo: {
-          black:   '#0a0a0a',
-          deep:    '#111111',
-          card:    '#141414',
-          border:  '#1e1e1e',
-          muted:   '#2a2a2a',
-          dim:     '#555555',
-          mid:     '#888888',
-          light:   '#b8b4ae',
-          off:     '#ede8e3',
-          white:   '#f7f4f0',
-          amber:   '#c8a66a',
-          'amber-dim': '#9e7e48',
+          surface: colors.white,
+          subtle: colors.slate[50],
+          border: colors.slate[200],
+          control: colors.slate[500],
+          ink: colors.slate[900],
+          body: colors.slate[700],
+          secondary: colors.slate[600],
+          accent: colors.blue[800],
+          'accent-hover': colors.blue[900],
         },
       },
       fontFamily: {
