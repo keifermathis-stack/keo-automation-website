@@ -66,7 +66,7 @@ export default function HowItWorks() {
         {/* Short line */}
         <div className="text-center mb-10">
           <p className="text-sm md:text-base text-keo-body font-light">
-            Most shops are live within <span className="text-keo-accent">a week.</span>
+            Every system is built around how your business already works.
           </p>
         </div>
 

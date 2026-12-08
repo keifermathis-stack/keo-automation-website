@@ -11,6 +11,7 @@ import WebsitesWorkflowsPage from '@/pages/WebsitesWorkflowsPage';
 import AiPoweredToolsPage from '@/pages/AiPoweredToolsPage';
 import LeadCapturePage from '@/pages/LeadCapturePage';
 import FleetMaintenancePage from '@/pages/FleetMaintenancePage';
+import MissedCallTextBackPage from '@/pages/MissedCallTextBackPage';
 
 export default function App() {
   return (
@@ -27,6 +28,7 @@ export default function App() {
           <Route path="/ai-powered-tools" element={<AiPoweredToolsPage />} />
           <Route path="/lead-capture" element={<LeadCapturePage />} />
           <Route path="/fleet-maintenance-software" element={<FleetMaintenancePage />} />
+          <Route path="/missed-call-text-back" element={<MissedCallTextBackPage />} />
         </Routes>
         <ContactModal />
       </ContactModalProvider>

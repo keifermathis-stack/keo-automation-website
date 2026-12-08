@@ -80,10 +80,10 @@ export default function FleetMaintenancePage() {
             Fleet maintenance software
           </p>
           <h1 className="max-w-5xl font-display text-5xl leading-[1.05] tracking-tight text-keo-ink sm:text-6xl lg:text-8xl">
-            Your Fleet. Your Brand. Your Software.
+            The Best FedEx Contractor Maintenance App
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-keo-body md:text-lg">
-            A custom-branded fleet maintenance system that connects drivers, managers, and mechanics — without the paperwork, scattered messages, or unnecessary complexity.
+            Built inside a real FedEx Ground operation. Drivers report issues from the road, managers track every truck, and mechanics fix what matters — one app across every terminal.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -100,6 +100,27 @@ export default function FleetMaintenancePage() {
               Explore Features
             </a>
           </div>
+        </div>
+      </section>
+
+      <div className="border-b border-keo-border bg-keo-subtle">
+        <p className={`${container} py-6 text-sm text-keo-body`}>
+          Live across 6 terminals — Fort Smith, McAlester, Tulsa, Fayetteville, Broken Arrow, Bentonville.
+        </p>
+      </div>
+
+      <section className={`bg-keo-surface ${sectionPadding}`}>
+        <div className={container}>
+          <p className="mb-6 text-[11px] uppercase tracking-widest3 text-keo-accent">
+            Built for FedEx contractors
+          </p>
+          <h2 className={heading}>Built for the way contractors actually work.</h2>
+          <ul className="mt-8 max-w-2xl list-disc space-y-3 pl-5 text-keo-body">
+            <li>Drivers report issues from the road, on their phones, in seconds.</li>
+            <li>Managers see every truck across every terminal, in one place.</li>
+            <li>Mechanics get the issue, the truck, and the priority — nothing else.</li>
+            <li>Reports, due dates, and history stay with the truck.</li>
+          </ul>
         </div>
       </section>
 
