@@ -11,51 +11,81 @@ const serviceLinks: { label: string; to: string }[] = [
   { label: 'AI-powered tools', to: '/ai-powered-tools' },
 ];
 
-const problems = [
-  { stat: '62%', label: 'of calls to small businesses go unanswered' },
-  { stat: '40%', label: 'of leads never get a response' },
-  { stat: '15h', label: 'lost every week to manual scheduling' },
+const proofItems = [
+  '6 terminals running our fleet maintenance software',
+  'Under 1 minute from missed call to text back',
+  '3 steps from first call to live',
 ];
 
-export default function Automation() {
-  return (
-    <section id="automation" className="relative bg-keo-subtle py-20 md:py-28">
-      <div className="max-w-[1400px] mx-auto px-6 md:px-10">
-        {/* Section header */}
-        <div className="mb-14 md:mb-20 max-w-4xl">
-          <p className="text-[11px] tracking-widest3 uppercase text-keo-accent mb-6">
-            AI Automation
-          </p>
-          <h2 className="font-display text-5xl md:text-7xl lg:text-8xl text-keo-ink leading-[1.05]">
-            Every call answered<span className="text-keo-accent">.</span>
-            <br />
-            Every appointment booked<span className="text-keo-accent">.</span>
-            <br />
-            Every hour given back<span className="text-keo-accent">.</span>
-          </h2>
-          <p className="text-lg md:text-xl text-keo-body leading-relaxed font-light mt-8 max-w-2xl">
-            Most businesses lose revenue every day to missed calls, empty
-            calendars, and hours spent on work that should be automated. I
-            build the systems that fix that.
-          </p>
-        </div>
+const offerings = [
+  {
+    title: 'Fleet maintenance software',
+    description: 'A custom-branded maintenance app for your fleet. Drivers report issues from the road, managers track every truck, mechanics fix what matters.',
+    to: '/fleet-maintenance-software',
+  },
+  {
+    title: 'Missed-call text-back',
+    description: 'Every missed call gets a text back in under a minute, so the customer books with you instead of calling the next shop.',
+    to: '/missed-call-text-back',
+  },
+  {
+    title: 'AI phone callers',
+    description: 'An AI caller that answers the phone, qualifies the caller, and books the job — even when your team is out on a job.',
+  },
+  {
+    title: 'Lead capture',
+    description: 'Every lead from every channel, captured in one place and followed up automatically. No more leads lost to a missed call or an unanswered form.',
+  },
+  {
+    title: 'Lead generation',
+    description: 'Outbound systems that put your business in front of the customers you actually want, and keep the pipeline full.',
+  },
+  {
+    title: 'Custom software and apps',
+    description: "Software built around your operation, not the other way around. If the off-the-shelf tools don't fit how you work, we build one that does.",
+  },
+];
 
-        {/* Problem stats */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10">
-          {problems.map((p) => (
-            <div
-              key={p.label}
-              className="border-t border-keo-border pt-6"
-            >
-              <p className="font-display text-5xl md:text-6xl text-keo-accent mb-3">
-                {p.stat}
-              </p>
-              <p className="text-sm text-keo-body leading-relaxed font-light">
-                {p.label}
-              </p>
-            </div>
-          ))}
+export function ProofStrip() {
+  return (
+    <div className="border-b border-keo-border bg-keo-subtle">
+      <ul className="mx-auto grid max-w-[1400px] gap-3 px-6 py-6 text-sm text-keo-body md:grid-cols-3 md:gap-10 md:px-10">
+        {proofItems.map((item) => <li key={item}>{item}</li>)}
+      </ul>
+    </div>
+  );
+}
+
+export default function Automation() {
+  const linkStyle = 'mt-5 inline-block text-sm text-keo-accent hover:underline';
+
+  return (
+    <section id="services" className="relative scroll-mt-16 bg-keo-subtle py-20 md:scroll-mt-20 md:py-28">
+      <div id="automation" className="mx-auto max-w-[1400px] scroll-mt-24 px-6 md:scroll-mt-28 md:px-10">
+        <div className="mb-12 max-w-4xl md:mb-16">
+          <p className="mb-6 text-[11px] uppercase tracking-widest3 text-keo-accent">
+            What we build
+          </p>
+          <h2 className="font-display text-4xl leading-[1.05] text-keo-ink md:text-6xl lg:text-7xl">
+            Software and automation, built around your operation.
+          </h2>
+          <p className="mt-8 max-w-2xl text-lg font-light leading-relaxed text-keo-body md:text-xl">
+            Every business we work with runs on the phone and the road. We build the systems that handle the work between the call and the job.
+          </p>
         </div>
+        <ul className="grid gap-px overflow-hidden rounded-lg border border-keo-border bg-keo-border sm:grid-cols-2 lg:grid-cols-3">
+          {offerings.map(({ title, description, to }) => (
+            <li key={title} className="flex flex-col items-start bg-keo-surface p-6 md:p-8">
+              <h3 className="text-base font-medium text-keo-ink">{title}</h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-keo-body">{description}</p>
+              {to ? (
+                <Link to={to} className={linkStyle}>Learn more</Link>
+              ) : (
+                <a href="#contact" className={linkStyle}>Book a free call</a>
+              )}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

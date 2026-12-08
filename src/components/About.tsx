@@ -33,8 +33,7 @@ export default function About() {
 
               <p className="text-base md:text-lg text-keo-body leading-relaxed font-light">
                 I'm not interested in tech for its own sake. I focus on systems
-                that solve real problems and save real time — the kind that
-                pays for itself within the first month.
+                that solve real problems and save real time.
               </p>
 
               <p className="text-base md:text-lg text-keo-body leading-relaxed font-light">

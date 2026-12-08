@@ -13,6 +13,8 @@ type NavItem = {
 const NAV_ITEMS: NavItem[] = [
   { label: 'HOME', to: '/' },
   { label: 'AI AUTOMATION', to: '/', hash: 'automation' },
+  { label: 'Fleet Software', to: '/fleet-maintenance-software' },
+  { label: 'Text-Back', to: '/missed-call-text-back' },
   { label: 'ABOUT ME', to: '/about-me' },
   { label: 'CONTACT', to: '/', openModal: true },
 ];
@@ -76,7 +78,7 @@ export default function Nav() {
             {'KEOAUTOMATION'}
           </Link>
 
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden md:flex items-center gap-4 lg:gap-6">
             {NAV_ITEMS.map((item) => (
               <a
                 key={item.label}

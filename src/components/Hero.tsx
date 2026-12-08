@@ -8,20 +8,26 @@ export default function Hero() {
           Keo Automation
         </p>
         <h1 className="max-w-4xl font-display text-5xl leading-[1.05] tracking-tight text-keo-ink sm:text-6xl lg:text-8xl">
-          Custom software and automation
+          AI automation and custom software for businesses that live on the phone.
         </h1>
         <p className="mt-6 max-w-xl text-base leading-relaxed text-keo-body md:text-lg">
-          Our flagship offering is custom fleet maintenance software that helps
-          teams schedule preventive service, track work orders, and keep vehicle
-          service records in one place.
+          We build the systems that answer the phone, capture the lead, and keep the work moving. Custom software, apps, and AI automations — built around how your business actually runs.
         </p>
-        <a
-          href="#contact"
-          className="mt-8 inline-flex items-center gap-3 bg-keo-accent px-6 py-4 text-[11px] font-medium uppercase tracking-widest2 text-white transition-colors hover:bg-keo-accent-hover"
-        >
-          Book a free call
-          <ArrowDown size={16} aria-hidden="true" />
-        </a>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <a
+            href="#contact"
+            className="inline-flex items-center gap-3 bg-keo-accent px-6 py-4 text-[11px] font-medium uppercase tracking-widest2 text-white transition-colors hover:bg-keo-accent-hover"
+          >
+            Book a free call
+            <ArrowDown size={16} aria-hidden="true" />
+          </a>
+          <a
+            href="#services"
+            className="inline-flex items-center border border-keo-accent px-6 py-4 text-[11px] font-medium uppercase tracking-widest2 text-keo-accent transition-colors hover:bg-keo-subtle"
+          >
+            See what we build
+          </a>
+        </div>
       </div>
     </section>
   );
