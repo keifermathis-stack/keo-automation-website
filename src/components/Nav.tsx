@@ -12,7 +12,8 @@ type NavItem = {
 
 const NAV_ITEMS: NavItem[] = [
   { label: 'HOME', to: '/' },
-  { label: 'AI AUTOMATION', to: '/', hash: 'automation' },
+  { label: 'Services', to: '/', hash: 'automation' },
+  { label: 'AI Automation', to: '/ai-automation' },
   { label: 'Fleet Software', to: '/fleet-maintenance-software' },
   { label: 'Text-Back', to: '/missed-call-text-back' },
   { label: 'ABOUT ME', to: '/about-me' },
