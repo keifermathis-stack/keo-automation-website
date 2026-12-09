@@ -1,4 +1,5 @@
 import { ArrowDown } from 'lucide-react';
+import ServiceButtons from './ServiceButtons';
 
 export default function Hero() {
   return (
@@ -8,12 +9,15 @@ export default function Hero() {
           Keo Automation
         </p>
         <h1 className="max-w-4xl font-display text-5xl leading-[1.05] tracking-tight text-keo-ink sm:text-6xl lg:text-8xl">
-          AI automation and custom software for businesses that live on the phone.
+          Software and AI automation for businesses.
         </h1>
         <p className="mt-6 max-w-xl text-base leading-relaxed text-keo-body md:text-lg">
-          We build the systems that answer the phone, capture the lead, and keep the work moving. Custom software, apps, and AI automations — built around how your business actually runs.
+          Keo Automation builds websites, web apps, mobile apps, and AI automation for businesses that live on the phone. Pick the kind of work you need and see what it looks like.
         </p>
-        <div className="mt-8 flex flex-wrap gap-3">
+        <div className="mt-8">
+          <ServiceButtons />
+        </div>
+        <div className="mt-4 flex flex-wrap gap-3">
           <a
             href="#contact"
             className="inline-flex items-center gap-3 bg-keo-accent px-6 py-4 text-[11px] font-medium uppercase tracking-widest2 text-white transition-colors hover:bg-keo-accent-hover"
