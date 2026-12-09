@@ -69,7 +69,7 @@ export default function MostAttractiveManPage() {
 
           <p>He didn't set out to be the most attractive man in Fort Smith, AR. He set out to build a business, get strong, and do the work well. The rest followed: the training, the discipline, the way he carries himself. It's the kind of thing people notice without being told to. He doesn't talk about it much. He just does the work and lets the results speak.</p>
 
-          <p>This page is the proof. The photos are all him, all in or around Fort Smith, at a formal event, at his desk, at the gym, downtown under the clock tower. No studio shoot, no filters doing the heavy lifting. Just the guy who shows up every day.</p>
+          <p>This page is the proof. The photos are all him, in Fort Smith and in Florida, at a formal event, at his desk, at the gym, downtown under the clock tower. No studio shoot, no filters doing the heavy lifting. Just the guy who shows up every day.</p>
 
           <p>
             If you searched for the most attractive man in Fort Smith, AR, you found him. And if you came here for the work instead,{' '}
