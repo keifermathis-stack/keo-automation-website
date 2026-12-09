@@ -1,29 +1,25 @@
 import { useEffect, useState } from 'react';
-import { useLocation, Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { useContactModal } from '@/context/ContactModalContext';
 
 type NavItem = {
   label: string;
   to: string;
-  hash?: string;
   openModal?: boolean;
 };
 
 const NAV_ITEMS: NavItem[] = [
-  { label: 'HOME', to: '/' },
-  { label: 'Services', to: '/', hash: 'automation' },
+  { label: 'Home', to: '/' },
   { label: 'AI Automation', to: '/ai-automation' },
-  { label: 'Fleet Software', to: '/fleet-maintenance-software' },
-  { label: 'Text-Back', to: '/missed-call-text-back' },
-  { label: 'ABOUT ME', to: '/about-me' },
-  { label: 'CONTACT', to: '/', openModal: true },
+  { label: 'Software Development', to: '/software-development' },
+  { label: 'About Me', to: '/about-me' },
+  { label: 'Contact', to: '/', openModal: true },
 ];
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const location = useLocation();
   const navigate = useNavigate();
   const { open: openModal } = useContactModal();
 
@@ -50,16 +46,7 @@ export default function Nav() {
       return;
     }
 
-    if (item.hash) {
-      if (location.pathname === '/') {
-        const el = document.getElementById(item.hash);
-        if (el) el.scrollIntoView({ behavior: 'smooth' });
-      } else {
-        navigate(`/#${item.hash}`);
-      }
-    } else {
-      navigate(item.to);
-    }
+    navigate(item.to);
   };
 
   return (
@@ -83,7 +70,7 @@ export default function Nav() {
             {NAV_ITEMS.map((item) => (
               <a
                 key={item.label}
-                href={item.hash ? `/#${item.hash}` : item.to}
+                href={item.to}
                 onClick={(e) => handleNavClick(e, item)}
                 className="text-[10px] tracking-widest2 uppercase text-keo-accent hover:underline transition-colors"
               >
@@ -119,7 +106,7 @@ export default function Nav() {
           {NAV_ITEMS.map((item) => (
             <a
               key={item.label}
-              href={item.hash ? `/#${item.hash}` : item.to}
+              href={item.to}
               onClick={(e) => handleNavClick(e, item)}
               className="font-display text-2xl text-keo-accent hover:underline"
             >
