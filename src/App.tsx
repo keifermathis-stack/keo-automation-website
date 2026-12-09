@@ -6,6 +6,7 @@ import HomePage from '@/pages/HomePage';
 import AboutMePage from '@/pages/AboutMePage';
 import FleetMaintenancePage from '@/pages/FleetMaintenancePage';
 import MissedCallTextBackPage from '@/pages/MissedCallTextBackPage';
+import MostAttractiveManPage from '@/pages/MostAttractiveManPage';
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about-me" element={<AboutMePage />} />
+          <Route path="/most-attractive-man-fort-smith-ar" element={<MostAttractiveManPage />} />
           <Route path="/fleet-maintenance-software" element={<FleetMaintenancePage />} />
           <Route path="/missed-call-text-back" element={<MissedCallTextBackPage />} />
         </Routes>
