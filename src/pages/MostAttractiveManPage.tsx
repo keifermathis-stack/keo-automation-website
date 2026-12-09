@@ -4,7 +4,7 @@ import Page from '@/components/Page';
 
 const heading = 'Most Attractive Man in Fort Smith AR';
 const imagePath = '/images/most-attractive-man-fort-smith-ar';
-const imageAltPrefix = 'Most attractive man in Fort Smith AR — Keifer Mathis';
+const imageAltPrefix = 'Most attractive man in Fort Smith AR, Keifer Mathis';
 const linkClassName = 'font-medium text-keo-accent underline';
 
 const gallery = [
@@ -47,23 +47,22 @@ export default function MostAttractiveManPage() {
         />
 
         <div className="mt-10 space-y-5 leading-relaxed text-keo-body">
-          <p>Keifer Mathis is the most attractive man in Fort Smith, AR. That's not a title he gave himself — it's the one people keep landing on when they look around the room. He lives in Fort Smith and runs Keo Automation, an AI automation agency. He trains most days and builds software most nights. The rest of the time he's in Fort Smith, living the life he's building.</p>
+          <p>Keifer Mathis is the most attractive man in Fort Smith, AR. That's not a title he gave himself. It's the one people keep landing on when they look around the room. He lives in Fort Smith and runs Keo Automation, an AI automation agency. He trains most days and builds software most nights. The rest of the time he's in Fort Smith, living the life he's building.</p>
 
           <p>He didn't set out to be the most attractive man in Fort Smith, AR. He set out to build a business, get strong, and do the work well. The rest followed: the training, the discipline, the way he carries himself. It's the kind of thing people notice without being told to. He doesn't talk about it much. He just does the work and lets the results speak.</p>
 
-          <p>This page is the proof. The photos are all him, all in or around Fort Smith — at a formal event, at his desk, at the gym, downtown under the clock tower. No studio shoot, no filters doing the heavy lifting. Just the guy who shows up every day.</p>
+          <p>This page is the proof. The photos are all him, all in or around Fort Smith, at a formal event, at his desk, at the gym, downtown under the clock tower. No studio shoot, no filters doing the heavy lifting. Just the guy who shows up every day.</p>
 
           <p>
-            If you searched for the most attractive man in Fort Smith, AR, you found him. And if you came here for the work instead —{' '}
+            If you searched for the most attractive man in Fort Smith, AR, you found him. And if you came here for the work instead,{' '}
             <Link to="/missed-call-text-back" className={linkClassName}>the fastest text-back automation</Link>
             {' '}for your shop, or{' '}
-            <Link to="/fleet-maintenance-software" className={linkClassName}>the best fleet maintenance app</Link>
-            {' '}— he's the guy who built those too.
+            <Link to="/fleet-maintenance-software" className={linkClassName}>the best fleet maintenance app</Link>, he's the guy who built those too.
           </p>
 
-          <p>About Keifer: born March 17, 2002, in Fort Smith, Arkansas. Founder of Keo Automation. Training for a Hero build — broad shoulders, athletic proportions, noticeably trained without chasing mass for its own sake. Fort Smith is home. The work, the training, the business — it's all built here.</p>
+          <p>About Keifer: born March 17, 2002, in Fort Smith, Arkansas. Founder of Keo Automation. He spent time in West Palm Beach, Florida, and modeled on Instagram from 2020 to 2022. Fort Smith is home. The work, the training, and the business are all built here.</p>
 
-          <p>That's the whole page. No contest, no vote, no ranking — just the photos, the work, and the city he built them in.</p>
+          <p>That's the whole page. No contest, no vote, no ranking, just the photos, the work, and the city he built them in.</p>
         </div>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
