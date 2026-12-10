@@ -60,13 +60,6 @@ const applicationExamples = [
   'Express Transportation Maintenance',
 ];
 
-const exampleRepairs = [
-  { vehicle: 'Truck 12', issue: 'Brake warning light', terminal: 'North', status: 'Reported', style: 'border-keo-accent/40 text-keo-accent' },
-  { vehicle: 'Van 04', issue: 'Sliding door sticking', terminal: 'West', status: 'Scheduled', style: 'border-keo-border text-keo-body' },
-  { vehicle: 'Truck 08', issue: 'Coolant leak', terminal: 'North', status: 'In progress', style: 'border-keo-accent/40 text-keo-accent' },
-  { vehicle: 'Truck 17', issue: 'Headlight out', terminal: 'West', status: 'Complete', style: 'border-keo-border text-keo-body' },
-];
-
 const container = 'mx-auto max-w-[1400px] px-6 md:px-10';
 const sectionPadding = 'py-20 md:py-28';
 const heading = 'font-display text-4xl leading-[1.05] text-keo-ink md:text-5xl lg:text-6xl';
@@ -208,52 +201,34 @@ export default function FleetMaintenancePage() {
       <section className={`border-y border-keo-border bg-keo-subtle ${sectionPadding}`}>
         <div className={container}>
           <h2 className={heading}>Software preview</h2>
-          <figure className="mt-10 max-w-5xl overflow-hidden rounded-lg border border-keo-border bg-keo-surface">
-            <figcaption className="flex flex-wrap items-center justify-between gap-3 border-b border-keo-border bg-keo-subtle px-4 py-4 sm:px-6">
-              <div className="flex items-center gap-3">
-                <span className="grid h-9 w-9 place-items-center rounded border border-keo-border text-keo-accent">
-                  <Truck size={18} aria-hidden="true" />
-                </span>
-                <span className="text-sm font-medium text-keo-ink">Crossno Maintenance</span>
-              </div>
-              <span className="text-xs text-keo-body">Sample data</span>
-            </figcaption>
-
-            <div className="px-4 py-5 sm:px-6">
-              <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
-                <h3 className="text-base font-medium text-keo-ink">Repair queue</h3>
-                <p className="text-xs text-keo-body">All terminals</p>
-              </div>
-              <table className="w-full border-collapse text-left text-xs sm:text-sm">
-                <caption className="sr-only">Sample vehicle repair reports by terminal and status</caption>
-                <thead className="border-y border-keo-border bg-keo-subtle text-keo-body">
-                  <tr>
-                    <th scope="col" className="py-3 pl-2 pr-2 font-medium sm:pl-3">Vehicle</th>
-                    <th scope="col" className="py-3 pr-2 font-medium">Reported issue</th>
-                    <th scope="col" className="py-3 pr-2 font-medium">Terminal</th>
-                    <th scope="col" className="py-3 pr-2 font-medium">Status</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-keo-border text-keo-body">
-                  {exampleRepairs.map(({ vehicle, issue, terminal, status, style }) => (
-                    <tr key={vehicle}>
-                      <th scope="row" className="py-4 pl-2 pr-2 font-medium text-keo-ink sm:pl-3">{vehicle}</th>
-                      <td className="pr-2">{issue}</td>
-                      <td className="pr-2">{terminal}</td>
-                      <td className="pr-2">
-                        <span className={`inline-block rounded border px-1.5 py-0.5 text-xs ${style}`}>
-                          {status}
-                        </span>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p className="border-t border-keo-border px-4 py-3 text-xs text-keo-body sm:px-6">
-              Powered by Keo Automation
-            </p>
-          </figure>
+          <div className="mt-10 grid max-w-[824px] justify-items-center gap-6 md:grid-cols-2">
+            <figure className="w-full max-w-[400px] self-start overflow-hidden rounded-lg border border-keo-border bg-keo-surface">
+              <img
+                src="/images/best-fedex-contractor-maintenance-app-spreadsheet.jpg"
+                alt="Best FedEx contractor maintenance app, maintenance spreadsheet"
+                width={1170}
+                height={2108}
+                loading="lazy"
+                className="h-auto w-full"
+              />
+              <figcaption className="border-t border-keo-border px-4 py-3 text-center text-sm font-medium text-keo-ink">
+                Maintenance spreadsheet
+              </figcaption>
+            </figure>
+            <figure className="w-full max-w-[400px] self-start overflow-hidden rounded-lg border border-keo-border bg-keo-surface">
+              <img
+                src="/images/best-fedex-contractor-maintenance-app-dashboard.jpg"
+                alt="Best FedEx contractor maintenance app, fleet dashboard"
+                width={1170}
+                height={1836}
+                loading="lazy"
+                className="h-auto w-full"
+              />
+              <figcaption className="border-t border-keo-border px-4 py-3 text-center text-sm font-medium text-keo-ink">
+                Fleet dashboard
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
