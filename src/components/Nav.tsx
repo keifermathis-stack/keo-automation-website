@@ -68,7 +68,7 @@ export default function Nav() {
               alt="Keo Automation logo"
               className="h-9 w-9 shrink-0 rounded-full"
             />
-            {'KEOAUTOMATION'}
+            <span className="font-['Montserrat',sans-serif] font-extrabold tracking-wide">KEO AUTOMATION</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-4 lg:gap-6">
