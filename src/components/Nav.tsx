@@ -61,8 +61,13 @@ export default function Nav() {
         <nav className="max-w-[1400px] mx-auto px-6 md:px-10 h-16 md:h-20 flex items-center justify-between">
           <Link
             to="/"
-            className="font-display text-xl md:text-2xl tracking-widest2 text-keo-ink"
+            className="flex items-center gap-2 font-display text-xl md:text-2xl tracking-widest2 text-keo-ink"
           >
+            <img
+              src="/images/keo-automation-logo-mark.jpg"
+              alt="Keo Automation logo"
+              className="h-9 w-9 shrink-0 rounded-full"
+            />
             {'KEOAUTOMATION'}
           </Link>
 
