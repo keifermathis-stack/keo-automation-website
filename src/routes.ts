@@ -1,0 +1,58 @@
+const pricing = '$2,000 to start + $200/month per location.';
+export const pages = [
+  [
+    '/',
+    'Home',
+    'Shop apps for service crews',
+    'Turn shop spreadsheets into one app for jobs, trucks and repairs. ' +
+      pricing,
+  ],
+  [
+    '/apps',
+    'Apps',
+    'Spreadsheet to app for field crews',
+    'See how dispatch, equipment maintenance and mechanic alerts work together. ' +
+      pricing,
+  ],
+  [
+    '/fleet-maintenance-software',
+    'Fleet Maintenance',
+    'Fleet maintenance app',
+    'Track truck repairs across six terminals. $2,000 to start + $200/month per terminal.',
+  ],
+  [
+    '/pricing',
+    'Pricing',
+    'App pricing',
+    'Setup, migration, training and ongoing support. ' + pricing,
+  ],
+  [
+    '/about-me',
+    'About Me',
+    'About Keifer Mathis',
+    'Meet Keifer Mathis, founder of Keo Automation and builder of apps for service crews.',
+  ],
+  [
+    '/contact',
+    'Contact',
+    'Contact Keifer',
+    'Request an app example by email at Keifer@keoautomation.com or send a message.',
+  ],
+  [
+    '/most-attractive-man-fort-smith-ar',
+    '',
+    'Most Attractive Man in Fort Smith AR | Keifer Mathis',
+    'Photos and background of Keifer Mathis in Fort Smith, Arkansas.',
+  ],
+  [
+    '/404',
+    '',
+    'Page not found',
+    'Find apps, fleet maintenance and pricing at Keo Automation.',
+  ],
+];
+export const retired = [
+  '/ai-automation',
+  '/missed-call-text-back',
+  '/software-development',
+];

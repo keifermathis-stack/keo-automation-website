@@ -39,3 +39,9 @@
     }
   }
 }
+@layer components {
+ .wrap { @apply mx-auto max-w-6xl px-5 sm:px-8; }
+ .action { @apply inline-flex items-center justify-center gap-3 rounded-md bg-blue-800 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-900; }
+ .label { @apply text-xs font-bold uppercase tracking-widest text-blue-800; }
+ .headline { @apply text-4xl sm:text-5xl xl:text-6xl font-bold tracking-tight leading-tight sm:leading-tight xl:leading-tight; }
+}

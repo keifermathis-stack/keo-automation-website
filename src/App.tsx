@@ -1,31 +1,81 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { useEffect } from 'react';
+import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import ScrollToTop from '@/components/ScrollToTop';
-import ContactModalProvider from '@/components/ContactModalProvider';
-import ContactModal from '@/components/ContactModal';
-import HomePage from '@/pages/HomePage';
-import AiAutomationPage from '@/pages/AiAutomationPage';
-import SoftwareDevelopmentPage from '@/pages/SoftwareDevelopmentPage';
+import Contact from '@/components/Contact';
+import Page from '@/components/Page';
+import Offer, { Pricing } from '@/pages/Offer';
 import AboutMePage from '@/pages/AboutMePage';
-import FleetMaintenancePage from '@/pages/FleetMaintenancePage';
-import MissedCallTextBackPage from '@/pages/MissedCallTextBackPage';
 import MostAttractiveManPage from '@/pages/MostAttractiveManPage';
+import { pages, retired } from './routes';
 
-export default function App() {
+function NotFound() {
   return (
-    <BrowserRouter>
-      <ContactModalProvider>
-        <ScrollToTop />
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/ai-automation" element={<AiAutomationPage />} />
-          <Route path="/software-development" element={<SoftwareDevelopmentPage />} />
-          <Route path="/about-me" element={<AboutMePage />} />
-          <Route path="/most-attractive-man-fort-smith-ar" element={<MostAttractiveManPage />} />
-          <Route path="/fleet-maintenance-software" element={<FleetMaintenancePage />} />
-          <Route path="/missed-call-text-back" element={<MissedCallTextBackPage />} />
-        </Routes>
-        <ContactModal />
-      </ContactModalProvider>
-    </BrowserRouter>
+    <Page>
+      <div className="wrap py-20">
+        <h1 className="headline mb-8">Page not found</h1>
+        <Link className="action" to="/apps">
+          Explore apps
+        </Link>
+      </div>
+    </Page>
+  );
+}
+export default function App() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const [, , title, description] =
+      pages.find(([path]) => path === (pathname.replace(/\/+$/, '') || '/')) ??
+      pages[pages.length - 1];
+    document.title = title + ' | Keo Automation';
+    document
+      .querySelector('meta[property="og:title"]')
+      ?.setAttribute('content', document.title);
+    document
+      .querySelectorAll(
+        'meta[name="description"],meta[property="og:description"]',
+      )
+      .forEach((tag) => tag.setAttribute('content', description));
+  }, [pathname]);
+  return (
+    <>
+      <ScrollToTop />
+      <Routes>
+        <Route path="/" element={<Offer kind="home" />} />
+        <Route path="/apps" element={<Offer kind="apps" />} />
+        <Route
+          path="/fleet-maintenance-software"
+          element={<Offer kind="fleet" />}
+        />
+        <Route
+          path="/pricing"
+          element={
+            <Page>
+              <Pricing standalone />
+            </Page>
+          }
+        />
+        <Route
+          path="/contact"
+          element={
+            <Page>
+              <Contact />
+            </Page>
+          }
+        />
+        <Route path="/about-me" element={<AboutMePage />} />
+        <Route
+          path="/most-attractive-man-fort-smith-ar"
+          element={<MostAttractiveManPage />}
+        />
+        {retired.map((path) => (
+          <Route
+            key={path}
+            path={path}
+            element={<Navigate replace to="/apps" />}
+          />
+        ))}
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </>
   );
 }

@@ -1,8 +1,8 @@
 {
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+  "cleanUrls": true,
+  "redirects": [
+    {"source": "/ai-automation", "destination": "/apps", "permanent": true},
+    {"source": "/missed-call-text-back", "destination": "/apps", "permanent": true},
+    {"source": "/software-development", "destination": "/apps", "permanent": true}
   ]
 }
