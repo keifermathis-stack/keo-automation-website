@@ -89,7 +89,7 @@ export function Pricing({
             'Setup, configuration, data migration and staff training.',
           ],
           [
-            '$200/month per ' + (fleet ? 'terminal' : 'location'),
+            '$227/month per ' + (fleet ? 'terminal' : 'location'),
             'Hosting, updates, support and alerts.',
           ],
         ].map(([price, detail]) => (
@@ -140,7 +140,7 @@ export default function Offer({ kind }: { kind: keyof typeof offers }) {
               {intro}
             </p>
             <p className="mt-5 font-semibold text-blue-950">
-              $2,000 to start + $200/month per {fleet ? 'terminal' : 'location'}
+              $2,000 to start + $227/month per {fleet ? 'terminal' : 'location'}
             </p>
             <div className="flex flex-wrap items-center gap-6 mt-7">
               {fleet ? (

@@ -1,4 +1,4 @@
-const pricing = '$2,000 to start + $200/month per location.';
+const pricing = '$2,000 to start + $227/month per location.';
 export const pages = [
   [
     '/',
@@ -18,7 +18,7 @@ export const pages = [
     '/fleet-maintenance-software',
     'Fleet Maintenance',
     'Fleet maintenance app',
-    'Track truck repairs across six terminals. $2,000 to start + $200/month per terminal.',
+    'Track truck repairs across six terminals. $2,000 to start + $227/month per terminal.',
   ],
   [
     '/pricing',
