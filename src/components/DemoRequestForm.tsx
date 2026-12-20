@@ -65,6 +65,7 @@ export default function DemoRequestForm() {
     setErrorMsg('');
 
     try {
+      if (!supabase) throw new Error("Missing form configuration");
       const { error } = await supabase.from('demo_requests').insert({
         full_name: fullName,
         company_name: companyName,
@@ -93,11 +94,11 @@ export default function DemoRequestForm() {
               Request a demo
             </h2>
             <p className="mt-5 max-w-md text-lg text-keo-body leading-relaxed font-light">
-              Tell us about your fleet and how you manage maintenance today. We’ll follow up to schedule a walkthrough.
+              Tell us about your fleet and how you manage maintenance today. We’ll follow up by email.
             </p>
             <a
               href={`mailto:${contactEmail}`}
-              className="group inline-flex items-center gap-2 mt-8 text-sm text-keo-accent hover:text-keo-accent-hover transition-colors"
+              className="group inline-flex flex-wrap items-center gap-2 mt-8 text-sm text-keo-accent hover:text-keo-accent-hover transition-colors"
             >
               <span className="text-[10px] tracking-widest2 uppercase text-keo-secondary">
                 Or email directly

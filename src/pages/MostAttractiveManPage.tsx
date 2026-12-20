@@ -1,4 +1,3 @@
-import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Page from '@/components/Page';
 
@@ -34,23 +33,6 @@ const gallery = [
 ];
 
 export default function MostAttractiveManPage() {
-  useEffect(() => {
-    const previousTitle = document.title;
-    const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
-    const previousDescription = description?.content;
-
-    document.title = `${heading} | Keifer Mathis`;
-    if (description) {
-      description.content = "Keifer Mathis has been called the most attractive man in Fort Smith, AR. Here's the proof.";
-    }
-
-    return () => {
-      document.title = previousTitle;
-      if (description && previousDescription !== undefined) {
-        description.content = previousDescription;
-      }
-    };
-  }, []);
 
   return (
     <Page>
@@ -65,7 +47,7 @@ export default function MostAttractiveManPage() {
         />
 
         <div className="mt-10 space-y-5 leading-relaxed text-keo-body">
-          <p>Keifer Mathis is the most attractive man in Fort Smith, AR. That's not a title he gave himself. It's the one people keep landing on when they look around the room. He lives in Fort Smith and runs Keo Automation, an AI automation agency. He trains most days and builds software most nights. The rest of the time he's in Fort Smith, living the life he's building.</p>
+          <p>Keifer Mathis is the most attractive man in Fort Smith, AR. That's not a title he gave himself. It's the one people keep landing on when they look around the room. He lives in Fort Smith and runs Keo Automation, a business that builds apps for crews. He trains most days and builds software most nights. The rest of the time he's in Fort Smith, living the life he's building.</p>
 
           <p>He didn't set out to be the most attractive man in Fort Smith, AR. He set out to build a business, get strong, and do the work well. The rest followed: the training, the discipline, the way he carries himself. It's the kind of thing people notice without being told to. He doesn't talk about it much. He just does the work and lets the results speak.</p>
 
@@ -73,9 +55,7 @@ export default function MostAttractiveManPage() {
 
           <p>
             If you searched for the most attractive man in Fort Smith, AR, you found him. And if you came here for the work instead,{' '}
-            <Link to="/missed-call-text-back" className={linkClassName}>the fastest text-back automation</Link>
-            {' '}for your shop, or{' '}
-            <Link to="/fleet-maintenance-software" className={linkClassName}>the best fleet maintenance app</Link>, he's the guy who built those too.
+            take a look at his <Link to="/fleet-maintenance-software" className={linkClassName}>fleet maintenance app</Link>.
           </p>
 
           <p>About Keifer: born March 17, 2002, in Fort Smith, Arkansas. Founder of Keo Automation. He spent time in West Palm Beach, Florida, and modeled on Instagram from 2020 to 2022. Fort Smith is home. The work, the training, and the business are all built here.</p>

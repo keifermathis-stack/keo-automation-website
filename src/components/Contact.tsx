@@ -37,6 +37,11 @@ export default function Contact() {
       return;
     }
 
+    if (!supabase) {
+      setStatus("error");
+      setErrorMsg("The form is unavailable. Please email me directly.");
+      return;
+    }
     const { error } = await supabase
       .from('contact_submissions')
       .insert({ name: trimmedName, email: trimmedEmail, message: trimmedMessage });
@@ -61,19 +66,15 @@ export default function Contact() {
             <p className="text-[11px] tracking-widest3 uppercase text-keo-accent mb-6">
               Contact
             </p>
-            <h2 className="font-display text-5xl md:text-7xl lg:text-9xl text-keo-ink leading-[1] mb-8">
-              Let's get your
-              <br />
-              time back<span className="text-keo-accent">.</span>
-            </h2>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+              Get in touch</h1>
             <p className="text-lg text-keo-body leading-relaxed font-light max-w-md">
-              If your business is losing calls, leads, or hours, let's talk.
-              Let's build the system that fixes it.
+              Tell me what your crew tracks today and ask for an example. I’ll reply by email.
             </p>
 
             <a
               href={`mailto:${contactEmail}`}
-              className="group inline-flex items-center gap-2 mt-8 text-sm text-keo-accent hover:text-keo-accent-hover transition-colors"
+              className="group inline-flex flex-wrap items-center gap-2 mt-8 text-sm text-keo-accent hover:text-keo-accent-hover transition-colors"
             >
               <span className="text-[10px] tracking-widest2 uppercase text-keo-secondary">
                 Or email directly

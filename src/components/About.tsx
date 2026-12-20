@@ -20,15 +20,13 @@ export default function About() {
               About Me
             </p>
 
-            <h2 className="font-display text-5xl md:text-7xl lg:text-8xl text-keo-ink leading-[1.05] mb-10">
+            <h1 className="font-display text-5xl md:text-7xl lg:text-8xl text-keo-ink leading-[1.05] mb-10">
               I'm Keifer<span className="text-keo-accent">.</span>
-            </h2>
+            </h1>
 
             <div className="space-y-6 max-w-xl">
               <p className="text-lg md:text-xl text-keo-body leading-relaxed font-light">
-                I build AI systems that answer calls, book appointments, and
-                capture leads — so the phone never gets missed and the
-                calendar stays full without someone babysitting it.
+                I build apps for crews who track jobs, trucks, and repairs in spreadsheets.
               </p>
 
               <p className="text-base md:text-lg text-keo-body leading-relaxed font-light">
@@ -44,7 +42,7 @@ export default function About() {
             </div>
 
             <div className="mt-12 flex flex-wrap gap-3">
-              {['Founder', 'AI Systems', 'Automation'].map((t) => (
+              {['Founder', 'Apps', 'Fleet maintenance'].map((t) => (
                 <span
                   key={t}
                   className="text-[10px] tracking-widest2 uppercase text-keo-body border border-keo-border px-4 py-2"
