@@ -69,6 +69,12 @@ function Board() {
     </figure>
   );
 }
+function monthlyPricing(fleet: boolean) {
+  return fleet
+    ? 'Most terminals run $227/month. Simpler setups cost less.'
+    : 'Most crew apps run $227/month per location. Simpler tools cost less.';
+}
+
 export function Pricing({
   fleet = false,
   standalone = false,
@@ -86,11 +92,18 @@ export function Pricing({
         {[
           [
             '$2,000 to start',
-            'Setup, configuration, data migration and staff training.',
+            'Setup, configuration, data migration and staff training.' +
+              (standalone
+                ? ' Typical example: one location = $2,000 to start, then $227/month.'
+                : ''),
           ],
           [
-            '$200/month per ' + (fleet ? 'terminal' : 'location'),
-            'Hosting, updates, support and alerts.',
+            'Monthly depends on the tool.',
+            monthlyPricing(fleet) +
+              ' Hosting, updates, support and alerts.' +
+              (standalone
+                ? ' We base your monthly quote on how many people use the app, the alerts and texts it sends, and the support you need. We quote it before we build, so there are no surprises.'
+                : ''),
           ],
         ].map(([price, detail]) => (
           <div key={price} className="border rounded-lg p-6">
@@ -140,7 +153,7 @@ export default function Offer({ kind }: { kind: keyof typeof offers }) {
               {intro}
             </p>
             <p className="mt-5 font-semibold text-blue-950">
-              $2,000 to start + $200/month per {fleet ? 'terminal' : 'location'}
+              $2,000 to start. Monthly depends on the tool. {monthlyPricing(fleet)}
             </p>
             <div className="flex flex-wrap items-center gap-6 mt-7">
               {fleet ? (
