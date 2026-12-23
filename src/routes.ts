@@ -22,6 +22,12 @@ export const pages = [
     'Track truck repairs across six terminals. $2,000 to start. Monthly depends on the tool. Most fleet apps run $227/month per terminal.',
   ],
   [
+    '/express-tracker',
+    'Express Tracker',
+    'Express Tracker for FedEx Ground contractors',
+    'Follow the inbound Express flight on a map, check delays and see when the truck should reach your terminal. Review past mornings to plan dispatch.',
+  ],
+  [
     '/pricing',
     'Pricing',
     'App pricing',
