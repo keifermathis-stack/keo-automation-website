@@ -183,7 +183,11 @@ export default function Offer({ kind }: { kind: keyof typeof offers }) {
       <div className="bg-blue-900 text-white">
         <div className="wrap py-6 flex flex-wrap justify-between gap-4">
           <strong>Our fleet maintenance app runs across six terminals.</strong>
-          {!fleet && (
+          {fleet ? (
+            <Link className="underline underline-offset-4" to="/express-tracker">
+              Plan dispatch with Express Tracker →
+            </Link>
+          ) : (
             <Link
               className="underline underline-offset-4"
               to="/fleet-maintenance-software"
@@ -202,6 +206,23 @@ export default function Offer({ kind }: { kind: keyof typeof offers }) {
           </div>
         ))}
       </section>
+      {!fleet && (
+        <section className="wrap mt-12">
+          <div className="rounded-xl border border-blue-100 bg-blue-50 p-7 md:flex items-center justify-between gap-8">
+            <div className="max-w-2xl">
+              <h2 className="text-xl font-bold">Express Tracker</h2>
+              <p className="mt-2 leading-7 text-slate-600">
+                A FedEx Ground operation in Arkansas tracks the Memphis to Tulsa
+                flight and the truck trip to the terminal. See how to plan
+                dispatch around the estimated arrival.
+              </p>
+            </div>
+            <Link className="action mt-5 md:mt-0 shrink-0" to="/express-tracker">
+              See Express Tracker <ArrowRight size={16} />
+            </Link>
+          </div>
+        </section>
+      )}
       {kind === 'apps' && (
         <section className="wrap pt-16">
           <h2 className="text-3xl font-bold tracking-tight">

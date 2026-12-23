@@ -1,3 +1,4 @@
+import ExpressTracker from '@/pages/ExpressTracker';
 import { useEffect } from 'react';
 import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import ScrollToTop from '@/components/ScrollToTop';
@@ -46,6 +47,7 @@ export default function App() {
           path="/fleet-maintenance-software"
           element={<Offer kind="fleet" />}
         />
+        <Route path="/express-tracker" element={<ExpressTracker />} />
         <Route
           path="/pricing"
           element={
