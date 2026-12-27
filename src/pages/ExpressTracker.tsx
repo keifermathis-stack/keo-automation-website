@@ -21,6 +21,20 @@ export default function ExpressTracker() {
             </p>
             <p className="mt-5 font-semibold text-blue-950">{pricing}</p>
           </div>
+          <figure className="mx-auto max-w-xs">
+            <img
+              className="w-full rounded-2xl border border-slate-200 shadow-lg shadow-blue-950/10"
+              src="/images/fedex-contractor-app-express-tracker.jpg"
+              alt="FedEx contractor app Express Tracker showing the Express truck on the way to your terminal"
+              width={1152}
+              height={2048}
+            />
+            <figcaption className="mt-3 text-center text-sm font-semibold text-blue-950">
+              Express Tracker
+            </figcaption>
+          </figure>
+        </div>
+        <div className="wrap pb-14">
           <div className="rounded-xl border border-blue-100 bg-white p-6 sm:p-8 shadow-sm">
             <p className="label">Live example · Arkansas</p>
             <h2 className="mt-4 text-2xl font-bold">From Memphis to the terminal</h2>
