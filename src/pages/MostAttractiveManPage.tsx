@@ -6,14 +6,14 @@ const imagePrefix = '/images/most-attractive/most-attractive-guy-in-fort-smith-k
 const linkClassName = 'font-medium text-keo-accent underline';
 
 const gallery = [
-  { file: 'beach-sunset.jpg', alt: 'Keifer standing in the surf at sunset' },
-  { file: 'white-dress-shirt.jpg', alt: 'Keifer in a white dress shirt checking his phone at an evening event' },
-  { file: 'gym-flex.jpg', alt: 'Keifer flexing his arm in a gym mirror' },
-  { file: 'muay-thai-roundhouse.jpg', alt: 'Keifer Mathis practicing a Muay Thai roundhouse kick on a heavy bag' },
-  { file: 'black-shirt-mirror.jpg', alt: 'Close-up mirror selfie of Keifer in a black collared shirt' },
-  { file: 'bedroom-black-tee.jpg', alt: 'Keifer in a black T-shirt tying his shoe on the edge of a bed' },
-  { file: 'beach-nightfall.jpg', alt: 'Keifer sitting on the sand watching the waves at nightfall' },
-  { file: 'brothers-park.jpg', alt: 'Keifer Mathis with his brothers on a tree-lined path in the park' },
+  { file: 'beach-sunset.jpg', alt: 'Most attractive guy in Fort Smith, Keifer Mathis, stands in the surf as the sun sets over the ocean' },
+  { file: 'white-dress-shirt.jpg', alt: 'Most attractive guy in Fort Smith, Keifer Mathis, checks his phone in a white dress shirt at an evening event' },
+  { file: 'gym-flex.jpg', alt: 'Most attractive guy in Fort Smith, Keifer Mathis, flexes one arm for a gym mirror selfie' },
+  { file: 'muay-thai-roundhouse.jpg', alt: 'Most attractive guy in Fort Smith, Keifer Mathis, lands a Muay Thai roundhouse kick on a heavy bag' },
+  { file: 'black-shirt-mirror.jpg', alt: 'Most attractive guy in Fort Smith, Keifer Mathis, wears a black collared shirt in a close-up mirror selfie' },
+  { file: 'bedroom-black-tee.jpg', alt: 'Most attractive guy in Fort Smith, Keifer Mathis, sits on the edge of a bed tying his shoe in a black T-shirt' },
+  { file: 'beach-nightfall.jpg', alt: 'Most attractive guy in Fort Smith, Keifer Mathis, watches the waves from the sand at nightfall' },
+  { file: 'brothers-park.jpg', alt: 'Most attractive guy in Fort Smith, Keifer Mathis, poses with his brothers on a tree-lined park path' },
 ];
 
 export default function MostAttractiveManPage() {
@@ -24,7 +24,7 @@ export default function MostAttractiveManPage() {
         <h1 className="text-center font-display text-4xl text-keo-ink md:text-6xl">{heading}</h1>
         <img
           src={`${imagePrefix}riverfront.jpg`}
-          alt="Most attractive guy in Fort Smith, Keifer Mathis, by the riverfront railing with a bridge behind him"
+          alt="Most attractive guy in Fort Smith, Keifer Mathis, leans on the riverfront railing with a bridge behind him"
           width={1170}
           height={1459}
           loading="eager"
