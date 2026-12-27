@@ -1,37 +1,34 @@
-const pricing =
-  '$2,000 to start. Monthly depends on the tool. Most crew apps run $227/month per location.';
+export const pricing = '$2,000 to start. $227 per terminal per month.';
 export const pages = [
   [
     '/',
     'Home',
-    'Shop apps for service crews',
-    'Turn shop spreadsheets into one app for jobs, trucks and repairs. ' +
-      pricing,
+    'The All-in-One App for FedEx Contractors',
+    'Manage fleet maintenance, track Express arrivals and plan dispatch in one FedEx contractor app. ' + pricing,
   ],
   [
     '/apps',
     'Apps',
-    'Spreadsheet to app for field crews',
-    'See how dispatch, equipment maintenance and mechanic alerts work together. ' +
-      pricing,
+    'FedEx Contractor App Tools and Custom Crew Apps',
+    'Explore mechanic texts, dispatch tools and team messaging in one FedEx contractor app. ' + pricing,
   ],
   [
     '/fleet-maintenance-software',
     'Fleet Maintenance',
-    'Fleet maintenance app',
-    'Track truck repairs across six terminals. $2,000 to start. Monthly depends on the tool. Most fleet apps run $227/month per terminal.',
+    'Fleet Maintenance for FedEx Contractors',
+    'Report truck issues, text mechanics and track repairs across terminals in the FedEx contractor app. ' + pricing,
   ],
   [
     '/express-tracker',
     'Express Tracker',
-    'Express Tracker for FedEx Ground contractors',
-    'Follow the inbound Express flight on a map, check delays and see when the truck should reach your terminal. Review past mornings to plan dispatch.',
+    'Express Tracker for FedEx Contractors',
+    'Check Express arrival estimates by terminal and review flight history in the FedEx contractor app. ' + pricing,
   ],
   [
     '/pricing',
     'Pricing',
-    'App pricing',
-    'Setup, migration, training and ongoing support. ' + pricing,
+    'FedEx Contractor App Pricing',
+    'See what setup, training and ongoing support include for the all-in-one FedEx contractor app. ' + pricing,
   ],
   [
     '/about-me',

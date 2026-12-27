@@ -44,6 +44,10 @@ export default function App() {
         <Route path="/" element={<Offer kind="home" />} />
         <Route path="/apps" element={<Offer kind="apps" />} />
         <Route
+          path="/fleet-maintenance"
+          element={<Navigate replace to="/fleet-maintenance-software" />}
+        />
+        <Route
           path="/fleet-maintenance-software"
           element={<Offer kind="fleet" />}
         />
