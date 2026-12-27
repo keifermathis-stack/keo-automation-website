@@ -22,55 +22,7 @@ const offers = {
     'Fleet Maintenance connects drivers and mechanics in the same app you use for Express tracking and dispatch. Follow each truck from the first report to its return to service.',
   ],
 };
-function Board() {
-  return (
-    <figure className="rounded-xl border bg-white shadow-xl shadow-blue-950/10 overflow-hidden">
-      <figcaption className="bg-blue-950 text-white flex items-center justify-between p-5 gap-2 flex-wrap">
-        <span className="flex items-center gap-3 font-semibold">
-          <Truck />
-          Maintenance
-        </span>
-        <span className="text-xs text-blue-100">Example view</span>
-      </figcaption>
-      <div className="px-5">
-        {[
-          [
-            'Truck 14',
-            'Brake warning light',
-            'Reported',
-            'bg-orange-50 text-orange-900',
-          ],
-          ['Van 06', 'Coolant leak', 'In repair', 'bg-blue-50 text-blue-900'],
-          [
-            'Truck 03',
-            'Replace hose',
-            'Ready',
-            'bg-emerald-50 text-emerald-900',
-          ],
-        ].map(([unit, issue, status, color]) => (
-          <div
-            key={unit}
-            className="flex items-center justify-between gap-2 py-5 border-b text-sm"
-          >
-            <div>
-              <strong>{unit}</strong>
-              <p className="text-slate-600 mt-1">{issue}</p>
-            </div>
-            <span
-              className={'rounded-full px-3 py-1 text-xs shrink-0 ' + color}
-            >
-              {status}
-            </span>
-          </div>
-        ))}
-        <div className="flex gap-3 items-center py-5 text-sm text-blue-800">
-          <Bell size={18} />
-          Mechanic alerted about Truck 14
-        </div>
-      </div>
-    </figure>
-  );
-}
+
 export function Pricing({ standalone = false }: { standalone?: boolean }) {
   const Heading = standalone ? 'h1' : 'h2';
   const Subheading = standalone ? 'h2' : 'h3';
@@ -173,7 +125,33 @@ export default function Offer({ kind }: { kind: keyof typeof offers }) {
               </Link>
             </div>
           </div>
-          <Board />
+          <div className="grid sm:grid-cols-2 gap-6 sm:gap-4 w-full max-w-xl mx-auto">
+            <figure className="mx-auto max-w-xs">
+              <img
+                className="w-full rounded-2xl border border-slate-200 shadow-lg shadow-blue-950/10"
+                src="/images/fedex-contractor-app-maintenance-spreadsheet.jpg"
+                alt="FedEx contractor app maintenance spreadsheet showing open truck reports"
+                width={1040}
+                height={2256}
+              />
+              <figcaption className="mt-3 text-center text-sm font-semibold text-blue-950">
+                Maintenance spreadsheet
+              </figcaption>
+            </figure>
+            <figure className="mx-auto max-w-xs">
+              <img
+                className="w-full rounded-2xl border border-slate-200 shadow-lg shadow-blue-950/10"
+                src="/images/fedex-contractor-app-dashboard.jpg"
+                alt="FedEx contractor app dashboard showing open, fixed, and overdue reports"
+                width={1040}
+                height={2256}
+                loading="lazy"
+              />
+              <figcaption className="mt-3 text-center text-sm font-semibold text-blue-950">
+                Dashboard
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </section>
       <div className="bg-blue-900 text-white">
