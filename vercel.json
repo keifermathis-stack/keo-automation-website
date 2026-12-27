@@ -1,6 +1,7 @@
 {
   "cleanUrls": true,
   "redirects": [
+    {"source": "/fleet-maintenance", "destination": "/fleet-maintenance-software", "permanent": true},
     {"source": "/ai-automation", "destination": "/apps", "permanent": true},
     {"source": "/missed-call-text-back", "destination": "/apps", "permanent": true},
     {"source": "/software-development", "destination": "/apps", "permanent": true}
