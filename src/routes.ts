@@ -63,3 +63,7 @@ export const retired = [
   '/missed-call-text-back',
   '/software-development',
 ];
+
+export function pageTitle(name: string) {
+  return name.includes(' | ') ? name : name + ' | Keo Automation';
+}

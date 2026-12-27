@@ -7,7 +7,7 @@ import Page from '@/components/Page';
 import Offer, { Pricing } from '@/pages/Offer';
 import AboutMePage from '@/pages/AboutMePage';
 import MostAttractiveManPage from '@/pages/MostAttractiveManPage';
-import { pages, retired } from './routes';
+import { pages, pageTitle, retired } from './routes';
 
 function NotFound() {
   return (
@@ -27,7 +27,7 @@ export default function App() {
     const [, , title, description] =
       pages.find(([path]) => path === (pathname.replace(/\/+$/, '') || '/')) ??
       pages[pages.length - 1];
-    document.title = title + ' | Keo Automation';
+    document.title = pageTitle(title);
     document
       .querySelector('meta[property="og:title"]')
       ?.setAttribute('content', document.title);
