@@ -72,7 +72,7 @@ export default function Offer({ kind }: { kind: keyof typeof offers }) {
     {
       Icon: Calculator,
       title: 'Stops per hour',
-      body: 'Calculate a driver’s pace from stops completed and time worked. Use it to decide where to send help during a shift.',
+      body: 'Drivers enter how many stops they have and pick a finish time. The calculator shows how many stops per hour they need to finish by then.',
     },
     {
       Icon: Bell,

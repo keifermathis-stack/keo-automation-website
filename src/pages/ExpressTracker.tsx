@@ -79,7 +79,8 @@ export default function ExpressTracker() {
             <Link className="text-blue-800 underline" to="/fleet-maintenance-software">Fleet Maintenance</Link>,
             then use the{' '}
             <Link className="text-blue-800 underline" to="/apps#tools">dispatch tools</Link>{' '}
-            to calculate stops per hour or broadcast a delay to drivers.
+            to broadcast a delay to drivers. Drivers can enter their stop count and pick a finish time
+            to see how many stops per hour they need to finish by then.
           </p>
           <a className="action mt-5" href={'mailto:' + contactEmail}>Email Keifer about the app</a>
         </section>
