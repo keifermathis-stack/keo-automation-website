@@ -7,10 +7,10 @@ const server = await createServer({
   appType: 'custom',
 });
 try {
-  const { pages, render } = await server.ssrLoadModule('/src/render.tsx');
+  const { pages, pageTitle, render } = await server.ssrLoadModule('/src/render.tsx');
   const template = await readFile('dist/index.html', 'utf8');
   for (const [path, , name, description] of pages) {
-    const title = name + ' | Keo Automation';
+    const title = pageTitle(name);
     const html = template
       .replace(/<title>.*?<\/title>/, '<title>' + title + '</title>')
       .replace(
