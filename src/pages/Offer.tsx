@@ -9,7 +9,7 @@ const offers = {
   home: [
     'Maintenance and dispatch',
     'The all-in-one app for FedEx contractors',
-    'Track truck repairs, check when Express freight will arrive and calculate stops per hour. Drivers, mechanics and managers stay in touch in one app.',
+    'The best FedEx contractor app for fleet maintenance, Express tracking, and dispatch tools.',
   ],
   apps: [
     'FedEx contractor app',

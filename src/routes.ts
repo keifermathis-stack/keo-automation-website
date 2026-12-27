@@ -4,7 +4,7 @@ export const pages = [
     '/',
     'Home',
     'The All-in-One App for FedEx Contractors',
-    'Manage fleet maintenance, track Express arrivals and plan dispatch in one FedEx contractor app. ' + pricing,
+    'The best FedEx contractor app for fleet maintenance, Express tracking, and dispatch tools. ' + pricing,
   ],
   [
     '/apps',
